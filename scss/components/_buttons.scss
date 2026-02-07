@@ -1,0 +1,33 @@
+%btn {
+    padding: 10px 20px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+}
+
+.btn-primary {
+    @extend %btn;
+    background-color: $main-color;
+
+    &:hover {
+        background-color: lighten($main-color, 10%);
+        color: $btn-color;
+
+    }
+}
+
+.btn-danger {
+    @extend %btn;
+    background-color: $secondary-color;
+    color: white;
+
+    &:hover {
+        background-color: lighten($secondary-color, 10%);
+        color: rgb(55, 47, 47);
+
+    }
+}

@@ -1,0 +1,22 @@
+$breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
+$container-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1320px
+) ;
+
+$main-color:#1B8FBF;
+;
+$secondary-color:#FE7F04;
+$link-color:#6c6b6b;
+$background-color:rgb(153, 153, 223);
+$btn-color:rgb(31, 24, 24);

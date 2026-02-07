@@ -1,0 +1,23 @@
+@import './helpers/variables';
+@import './helpers/mixins';
+@import './helpers/global';
+@import './helpers/fontawsome.scss';
+
+@import './components/buttons';
+@import './components/products';
+@import './components/testimonials';
+@import './components/sidebar-mobile';
+
+
+
+@import './pages/index';
+@import './pages/product1';
+@import './pages/index-content/about';
+@import './pages/index-content/products';
+@import './pages/index-content/testimonial';
+@import './pages/index-content/gallary';
+@import './pages/index-content/blogs';
+@import './pages/partners';
+
+@import './layout/header';
+@import './layout/footer';

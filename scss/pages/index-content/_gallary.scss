@@ -1,0 +1,26 @@
+.gallary {
+    background-color: rgb(233, 245, 234);
+    ;
+
+    margin: 5px 0;
+
+    .all-images {
+        padding-bottom: 10px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 10px;
+
+        .image {
+            height: 300px;
+            overflow: hidden;
+            border-radius: 10px;
+
+            img {
+                height: 100%;
+                width: 100%
+            }
+
+            ;
+        }
+    }
+}

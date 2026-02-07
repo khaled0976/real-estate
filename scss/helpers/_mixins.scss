@@ -1,0 +1,98 @@
+@mixin container($text-align) {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: $text-align;
+    padding-right: 15px;
+    padding-left: 15px;
+
+    @each $breakpoint , $width in $container-widths {
+        @media(min-width: map-get($breakpoints, $breakpoint)) {
+            max-width: $width;
+        }
+    }
+}
+
+@mixin up-media($breakpoint) {
+    @media(min-width: map-get($breakpoints, $breakpoint)) {
+        @content;
+    }
+}
+@mixin down-media($breakpoint) {
+    @media(max-width: map-get($breakpoints, $breakpoint)) {
+        @content;
+    }
+}
+
+@mixin flex-box($justify-content: center, $align-items: center, $flex-direction: row) {
+    display: flex;
+    justify-content: $justify-content;
+    align-items: $align-items;
+    flex-direction: $flex-direction;
+    // gap: 10px;
+}
+
+@mixin icon-style($dimension) {
+    @include flex-box();
+    width: $dimension;
+    height: $dimension;
+    border-radius: 50%;
+    background-color: $main-color;
+    color: black;
+
+
+    &:hover {
+        background-color: black;
+        color: white;
+        font-size: 20px;
+    }
+}
+
+@mixin bg-image($image-link) {
+    background-image: $image-link;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+@mixin befor-after($right, $left) {
+    position: absolute;
+    content: "";
+    top: 65px;
+    right: $right;
+    left: $left ;
+    // top: $top;
+    width:100px;
+    height: 2px;
+    background-color: $main-color;
+    @include up-media(md){
+        width: 50%;
+        height: 2px;
+    }
+    @include up-media(lg){
+            top: 70px;
+            height: 3px;
+
+        width: 70%;
+    }
+}
+
+%card-before-after {
+    position: absolute;
+    content: "";
+    width: 5px;
+    bottom: 0;
+    top: 100%;
+    transition: 0.3s;
+    background-color: $main-color;
+}
+
+@mixin card-before() {
+    @extend %card-before-after;
+    right: 0;
+}
+@mixin card-after() {
+    @extend %card-before-after;
+    left: 0;
+}

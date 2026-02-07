@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>يحيى للعقارات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href=""><img src="assets/media/images/logo-removebg-preview.png" alt="logo"></a>
+            </div>
+            <ul>
+                <li><a href="">الصفحة الرئيسية</a></li>
+                <li><a href="">عقارات</a></li>
+                <li><a href="">وكلاء عقاريين</a></li>
+                <li><a href="">خدمات</a></li>
+                <li><a href="">المدونة</a></li>
+                <li><a href="">من نحن</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href=""><i class="fa-brands fa-telegram"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+
+            </div>
+            <i class="fa-solid fa-bars mobile-bar-icon " id="mobile-bar-icon"></i>
+        </nav>
+
+    </header>
+    <section class="hero">
+        <div class="overlayer"></div>
+        <div class="hero-info container ">
+            <h1>شركة يحيى العالمية للعقارات و التسويق و التعهدات العامة</h1>
+            <p>شركة يحيى للعقارات والتعهدات العامة هي شريكك الموثوق في عالم التطوير والاستثمار العقاري. نتميز بتقديم
+                حلول متكاملة تشمل التطوير العقاري، وإدارة الممتلكات، وتنفيذ مشاريع التعهدات العامة بأعلى معايير الجودة.
+                نلتزم ببناء ثقة عملائنا من خلال الالتزام بالدقة، والشفافية، والتميز في التنفيذ.</p>
+            <div class="form-filter">
+                <form action="">
+                    <div class="search-area">
+                        <div class="search">
+                            <select name="" id="" required>
+                                <option value="" disabled selected>اختر نوع الخدمة</option>
+                                <option value="">بيع</option>
+                                <option value="">شراء</option>
+                                <option value="">آجار</option>
+                                <option value="">رهن</option>
+                            </select>
+                            <i class="fa-solid fa-circle-dollar-to-slot"></i>
+                        </div>
+                        <div class="search">
+                            <select name="" id="" required>
+                                <option value="" disabled selected>اختر نوع العقار</option>
+                                <option value="">شقة</option>
+                                <option value="">فيلا</option>
+                                <option value="">أرض زراعية</option>
+                                <option value="">محل</option>
+                            </select>
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <div class="search">
+                            <select name="" id="" required>
+                                <option value="" disabled selected>اختر موقع العقار </option>
+                                <option value="">دمشق</option>
+                                <option value="">حمص</option>
+                                <option value="">حماة</option>
+                                <option value="">إدلب</option>
+                                <option value="">حلب</option>
+                                <option value="">الرقة</option>
+                                <option value="">الحسكة</option>
+                                <option value="">طرطوس</option>
+                                <option value="">اللاذقية</option>
+                            </select>
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="range bg-white">
+                            <!-- <label for="range4" class="form-label">اختر المساحة المطلوبة</label> -->
+                            <input type="range" class="form-range" min="25" max="5000" value="25" step="25" id="range4">
+                            <output for="range4" id="rangeValue" aria-hidden="true" class="output"></output>
+                        </div>
+
+                        <div class="search">
+                            <input type="submit" class="btn-danger" value="اختر العقار الذي يناسبك" name="" id="">
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="about">
+        <div class="about-inner">
+            <div class="about-info">
+                <h2>لماذا يجب عليك اختيار موقعنا </h2>
+                <ul>
+                    <li><span style="font-weight: bold;">تجد كل ما تبحث عنه:</span> أكبر تشكيلة عقارية مُحدثة يومياً
+                        تشمل شققاً، فلل، محلات تجارية، ومشاريع جديدة.</li>
+                    <li><span style="font-weight: bold;">وثق بالمعلومات:</span> بيانات موثقة، صور حقيقية، خرائط دقيقة،
+                        ومواصفات كاملة بدون مفاجآت.</li>
+                    <li><span style="font-weight: bold;">وفر وقتك:</span> بحث سريع، تواصل مباشر مع المعلنين، وأدوات ذكية
+                        تساعدك في اتخاذ قرارك بثقة.</li>
+                    <li><span style="font-weight: bold;">استفد من خبرائنا:</span> احصل على استشارات مجانية في المفاوضات،
+                        الإجراءات القانونية، وتقييم العقار من مختصين.</li>
+                    <li><span style="font-weight: bold;">انضم لمجتمع ناجح:</span> آلاف القصص الناجحة، تقييمات حقيقية،
+                        ونصائح قيمة من تجارب المستخدمين.</li>
+                </ul>
+                <a class="btn-primary btn-info" href="https://google.com"> للمزيد انقر هنا</a>
+            </div>
+            <div class="about-img">
+                <div class="info-img1">
+                    <img src="assets/media/images/info-img1.png" alt="">
+                </div>
+                <div class="info-img-2-3">
+                    <img src="assets/media/images/info-img2.jpg" alt="">
+                    <img src="assets/media/images/info-img3.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="products">
+        <h2 class="title-sec">تصفح جميع العقارات</h2>
+        <p class="desc-sec">تجدون عندنا جميع الخيارات التي تناسب جميع الأذواق و الأسعار المناسبة ،فقط تجدون ذلك في موقع
+            يحيى للعقارات</p>
+        <div class="all-products container">
+            <a href="product1.html" target="_blank">
+                <div class="product-card">
+                    <div class="images">
+                        <img src="/assets/media/images/aqars/villa.jpg" alt="">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">فيلا</span>
+                        <h3>فيلا 3 طوابق للبيع</h3>
+                        <p class="location">ريف دمشق - يعفور - الجزيرة 87</p>
+                        <hr>
+                        <ul>
+                            <li>
+                                <span>غرفة</span>
+                                <span><i class="fa-solid fa-bed-pulse"></i>7</span>
+                            </li>
+                            <li>
+                                <span>مطبخ</span>
+                                <span><i class="fa-solid fa-kitchen-set"></i>3</span>
+                            </li>
+                            <li>
+                                <span>حمام</span>
+                                <span><i class="fa-solid fa-bath"></i>2</span>
+                            </li>
+                            <li>
+                                <span>صالون</span>
+                                <span><i class="fa-solid fa-door-open"></i>1</span>
+                            </li>
+                            <li>
+                                <span>مسبح</span>
+                                <span><i class="fa-solid fa-person-swimming"></i>2</span>
+                            </li>
+                        </ul>
+                        <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                    </div>
+
+                </div>
+            </a>
+            <div class="product-card">
+                <div class="images">
+                    <img src="/assets/media/images/aqars/img2.jpg" alt="">
+                </div>
+                <div class="product-info">
+                    <span class="category">منزل فخم</span>
+                    <h3>فيلا 3 طوابق للبيع</h3>
+                    <p class="location">ريف دمشق - حرستا - العجمي</p>
+                    <hr>
+                    <ul>
+                        <li>
+                            <span>غرفة</span>
+                            <span><i class="fa-solid fa-bed-pulse"></i>4</span>
+                        </li>
+                        <li>
+                            <span>مطبخ</span>
+                            <span><i class="fa-solid fa-kitchen-set"></i>1</span>
+                        </li>
+                        <li>
+                            <span>حمام</span>
+                            <span><i class="fa-solid fa-bath"></i>2</span>
+                        </li>
+                        <li>
+                            <span>صالون</span>
+                            <span><i class="fa-solid fa-door-open"></i>1</span>
+                        </li>
+                        <li>
+                            <span>مسبح</span>
+                            <span><i class="fa-solid fa-person-swimming"></i>0</span>
+                        </li>
+                    </ul>
+                    <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                </div>
+
+            </div>
+            <div class="product-card">
+                <div class="images">
+                    <img src="/assets/media/images/aqars/img3.jpg" alt="">
+                </div>
+                <div class="product-info">
+                    <span class="category">مجمع شقق</span>
+                    <h3>مجمع مؤلف من طابقين للبيع</h3>
+                    <p class="location">ريف دمشق - دوما - جانب البلدية</p>
+                    <hr>
+                    <ul>
+                        <li>
+                            <span>غرفة</span>
+                            <span><i class="fa-solid fa-bed-pulse"></i>9</span>
+                        </li>
+                        <li>
+                            <span>مطبخ</span>
+                            <span><i class="fa-solid fa-kitchen-set"></i>3</span>
+                        </li>
+                        <li>
+                            <span>حمام</span>
+                            <span><i class="fa-solid fa-bath"></i>2</span>
+                        </li>
+                        <li>
+                            <span>صالون</span>
+                            <span><i class="fa-solid fa-door-open"></i>1</span>
+                        </li>
+                        <li>
+                            <span>مسبح</span>
+                            <span><i class="fa-solid fa-person-swimming"></i>0</span>
+                        </li>
+                    </ul>
+                    <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                </div>
+
+            </div>
+            <div class="product-card">
+                <div class="images">
+                    <img src="/assets/media/images/aqars/villa/5.jpg" alt="">
+                </div>
+                <div class="product-info">
+                    <span class="category">مزرعة للبيع</span>
+                    <h3>مزرعة سبعة دونم للبيع</h3>
+                    <p class="location">دمشق - المزة</p>
+                    <hr>
+                    <ul>
+                        <li>
+                            <span>غرفة</span>
+                            <span><i class="fa-solid fa-bed-pulse"></i>7</span>
+                        </li>
+                        <li>
+                            <span>مطبخ</span>
+                            <span><i class="fa-solid fa-kitchen-set"></i>3</span>
+                        </li>
+                        <li>
+                            <span>حمام</span>
+                            <span><i class="fa-solid fa-bath"></i>2</span>
+                        </li>
+                        <li>
+                            <span>صالون</span>
+                            <span><i class="fa-solid fa-door-open"></i>1</span>
+                        </li>
+                        <li>
+                            <span>مسبح</span>
+                            <span><i class="fa-solid fa-person-swimming"></i>2</span>
+                        </li>
+                    </ul>
+                    <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                </div>
+
+            </div>
+            <div class="product-card">
+                <div class="images">
+                    <img src="/assets/media/images/aqars/img5.jpg" alt="">
+                </div>
+                <div class="product-info">
+                    <span class="category">محل</span>
+                    <h3>محل للبيع</h3>
+                    <p class="location">حمص - القصير</p>
+                    <hr>
+                    <ul>
+                        <li>
+                            <span>غرفة</span>
+                            <span><i class="fa-solid fa-bed-pulse"></i>7</span>
+                        </li>
+                        <li>
+                            <span>مطبخ</span>
+                            <span><i class="fa-solid fa-kitchen-set"></i>3</span>
+                        </li>
+                        <li>
+                            <span>حمام</span>
+                            <span><i class="fa-solid fa-bath"></i>2</span>
+                        </li>
+                        <li>
+                            <span>صالون</span>
+                            <span><i class="fa-solid fa-door-open"></i>1</span>
+                        </li>
+                        <li>
+                            <span>مسبح</span>
+                            <span><i class="fa-solid fa-person-swimming"></i>2</span>
+                        </li>
+                    </ul>
+                    <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                </div>
+
+            </div>
+            <div class="product-card">
+                <div class="images">
+                    <img src="/assets/media/images/aqars/img6.jpg" alt="">
+                </div>
+                <div class="product-info">
+                    <span class="category">مبنى</span>
+                    <h3>مبنى 3 طوابق للبيع</h3>
+                    <p class="location">ريف دمشق - عربين - دوار البلدية</p>
+                    <hr>
+                    <ul>
+                        <li>
+                            <span>غرفة</span>
+                            <span><i class="fa-solid fa-bed-pulse"></i>7</span>
+                        </li>
+                        <li>
+                            <span>مطبخ</span>
+                            <span><i class="fa-solid fa-kitchen-set"></i>3</span>
+                        </li>
+                        <li>
+                            <span>حمام</span>
+                            <span><i class="fa-solid fa-bath"></i>2</span>
+                        </li>
+                        <li>
+                            <span>صالون</span>
+                            <span><i class="fa-solid fa-door-open"></i>1</span>
+                        </li>
+                        <li>
+                            <span>مسبح</span>
+                            <span><i class="fa-solid fa-person-swimming"></i>2</span>
+                        </li>
+                    </ul>
+                    <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                </div>
+
+            </div>
+            <div class="product-card">
+                <div class="images">
+                    <img src="/assets/media/images/aqars/villa/5.jpg" alt="">
+                </div>
+                <div class="product-info">
+                    <span class="category">شقة فخمة</span>
+                    <h3>شقة فخمة للآجار</h3>
+                    <p class="location">دمشق - تنظيم كفرسوسة</p>
+                    <hr>
+                    <ul>
+                        <li>
+                            <span>غرفة</span>
+                            <span><i class="fa-solid fa-bed-pulse"></i>7</span>
+                        </li>
+                        <li>
+                            <span>مطبخ</span>
+                            <span><i class="fa-solid fa-kitchen-set"></i>3</span>
+                        </li>
+                        <li>
+                            <span>حمام</span>
+                            <span><i class="fa-solid fa-bath"></i>2</span>
+                        </li>
+                        <li>
+                            <span>صالون</span>
+                            <span><i class="fa-solid fa-door-open"></i>1</span>
+                        </li>
+                        <li>
+                            <span>مسبح</span>
+                            <span><i class="fa-solid fa-person-swimming"></i>2</span>
+                        </li>
+                    </ul>
+                    <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                </div>
+
+            </div>
+            <div class="product-card">
+                <div class="images">
+                    <img src="/assets/media/images/aqars/villa/4.jpg" alt="">
+                </div>
+                <div class="product-info">
+                    <span class="category">صالة أفراح</span>
+                    <h3>صالة أفراح مؤلفة من طابقين</h3>
+                    <p class="location">ريف دمشق - زملكا - جانب المقسم</p>
+                    <hr>
+                    <ul>
+                        <li>
+                            <span>غرفة</span>
+                            <span><i class="fa-solid fa-bed-pulse"></i>7</span>
+                        </li>
+                        <li>
+                            <span>مطبخ</span>
+                            <span><i class="fa-solid fa-kitchen-set"></i>3</span>
+                        </li>
+                        <li>
+                            <span>حمام</span>
+                            <span><i class="fa-solid fa-bath"></i>2</span>
+                        </li>
+                        <li>
+                            <span>صالون</span>
+                            <span><i class="fa-solid fa-door-open"></i>1</span>
+                        </li>
+                        <li>
+                            <span>مسبح</span>
+                            <span><i class="fa-solid fa-person-swimming"></i>2</span>
+                        </li>
+                    </ul>
+                    <button class="btn-primary send">انقر لمعرفة المزيد من التفاصيل </button>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+    <section class="testimonials">
+        <h2 class="title-sec"> آراء العملاء</h2>
+        <p class="desc-sec">تجدون مجموعة من آراء عملائنا الكرام في خدماتنا
+            يحيى للعقارات</p>
+        <div class="container all-testimonials">
+            <div class="testimonial-card">
+                <div class="image">
+                    <img src="./assets/media/images/testimonials/person1.jpg" alt="">
+                </div>
+                <h3>محمد سعيد</h3>
+                <span>محاسب</span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"موقع يحيى العقاري هو الأكثر تنظيمًا وسهولة في الاستخدام الذي صادفته! كل التفاصيل التي تبحث عنها
+                    موجودة وبصور عالية الجودة، مما وفر عليّ أسابيع من البحث العشوائي وجعلني أصل للعقار المناسب بسرعة
+                    وثقة."
+
+                </p>
+            </div>
+            <div class="testimonial-card">
+                <div class="image">
+                    <img src="./assets/media/images/testimonials/person2.jpg" alt="">
+                </div>
+                <h3>جورج سانوسيان</h3>
+                <span>مدير شركة</span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"ما يميز موقع يحيى العقاري هو مصداقية المعلومات وشفافية العروض. لم أواجه أي مفاجآت غير سارة، كل شيء
+                    مذكور بوضوح من السعر إلى المواصفات، وهذا نادر في السوق العقاري. أشعر بأمان تام في التعامل معهم."
+
+
+
+                </p>
+            </div>
+            <div class="testimonial-card">
+                <div class="image">
+                    <img src="./assets/media/images/testimonials/person3.jpg" alt="">
+                </div>
+                <h3>سعاد سعيد</h3>
+                <span>مسؤولة موارد بشرية</span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"فريق العمل خلف موقع يحيى العقاري هو سر تميزه. كانوا متابعين معي خطوة بخطوة، يجيبون على كل استفساري
+                    بسرعة واحترافية، ويساعدونني في التفاصيل التقنية حتى حصلت على ما أحلم به. أكثر من موقع، هو خدمة
+                    عقارية متكاملة."
+
+
+
+                </p>
+            </div>
+            <div class="testimonial-card">
+                <div class="image">
+                    <img src="./assets/media/images/testimonials/person4.jpg" alt="">
+                </div>
+                <h3>أحمد الأحمد</h3>
+                <span>طبيب قلبية</span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"موقع يحيى العقاري هو الأكثر تنظيمًا وسهولة في الاستخدام الذي صادفته! كل التفاصيل التي تبحث عنها
+                    موجودة وبصور عالية الجودة، مما وفر عليّ أسابيع من البحث العشوائي وجعلني أصل للعقار المناسب بسرعة
+                    وثقة."
+
+                </p>
+            </div>
+            <div class="testimonial-card">
+                <div class="image">
+                    <img src="./assets/media/images/testimonials/person5.jpg" alt="">
+                </div>
+                <h3>علاء الأغواني</h3>
+                <span>صاحب سلسلة مطاعم النخيل</span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"موقع يحيى العقاري هو الأكثر تنظيمًا وسهولة في الاستخدام الذي صادفته! كل التفاصيل التي تبحث عنها
+                    موجودة وبصور عالية الجودة، مما وفر عليّ أسابيع من البحث العشوائي وجعلني أصل للعقار المناسب بسرعة
+                    وثقة."
+
+                </p>
+            </div>
+            <div class="testimonial-card">
+                <div class="image">
+                    <img src="./assets/media/images/testimonials/person6.jpg" alt="">
+                </div>
+                <h3>عبد الرحمن مسعود</h3>
+                <span>مبرمج</span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"بغض النظر عن ميزانيتك أو متطلباتك، ستجد خيارات مناسبة لك على موقع يحيى العقاري. لديهم تشكيلة واسعة
+                    ومتنوعة من العقارات السكنية والتجارية، مع عروض حقيقية ذات قيمة سعرية ممتازة. أنصح به أي شخص جاد في
+                    البحث."
+
+
+
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="partners">
+        <h2 class="title-sec"> شركاؤنا المميزون</h2>
+        <div class="container our-partners">
+            <div class="partner card">
+                <div class="image">
+                    <img src="./assets/media/images/partners/img1.jpg" alt="partner1">
+                </div>
+                <h3>شركة بنيان المرتقى</h3>
+                <span>الشركة الرائدة في مجال الإكساء</span>
+                <p>شريكنا المعتمد في تحويل الرؤى إلى واقع ملموس. تختص "بنيان المرتقى" في إنشاء المشاريع السكنية
+                    والتجارية الفاخرة، مع التزام صارم بأعلى معايير الجودة والسلامة الهندسية والجدولة الزمنية. تعاوننا
+                    يضمن لعملائنا حصولهم على عقار مُقام على أسس متينة وتحت إشراف هندسي دقيق.</p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-telegram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <div class="partner card">
+                <div class="image">
+                    <img src="./assets/media/images/partners/img2.jpg" alt="partner1">
+                </div>
+                <h3>شركة ديكوريا</h3>
+                <span>الشركة الرائدة في مجال الديكور</span>
+                <p>
+                    الوصف: الشريك الذي يضيف الروح إلى المساحات. تقدم "ديكوريا" حلولاً شاملة للتشطيب الفاخر والديكور
+                    الداخلي، من التصميم المفاهيمي وحتى التنفيذ الدقيق لأدق التفاصيل. من خلالهم، نكمل لعملاء "يحيى
+                    العقاري" تجربتهم، ليتسلموا منازل جاهزة للعيش بلمسات جمالية وعملية تعكس ذوقهم.
+
+
+                </p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-telegram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <div class="partner card">
+                <div class="image">
+                    <img src="./assets/media/images/partners/img3.jpg" alt="partner1">
+                </div>
+                <h3>شركة أوفيس كيب</h3>
+                <span>شركة أوفيس كيب للإدارة العقارية</span>
+                <p>
+                    شريك العقول المطمئنة لملاك الوحدات الاستثمارية. تتفوق "أوفيس كيب" في إدارة وتشغيل العقارات التجارية
+                    والسكنية، من متابعة التأجير وصيانة المرافق إلى خدمة العملاء وإدارة الموارد المالية. نضمن معهم
+                    لعملائنا الملاك حماية استثماراتهم وتحقيق عوائد مستدامة بأعلى قدر من الاحترافية.
+                </p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-telegram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <div class="partner card">
+                <div class="image">
+                    <img src="./assets/media/images/partners/img4.jpg" alt="partner1">
+                </div>
+                <h3>شركة توبوغرافيا</h3>
+                <span>الشركة المتخصصة في الاستشارات الهندسية و العقارية</span>
+                <p>
+                    الوصف: شريك التخطيط الاستراتيجي والتصميم الذكي. تقدم "توبوغرافيا" خدمات استشارية هندسية متكاملة، من
+                    دراسة الجدوى و التصاميم المعمارية والإنشائية الأولية إلى الإشراف على التخطيط الحضري. شراكتنا تضمن
+                    للمطورين والعملاء تقديم دراسات وخطط دقيقة تزيد من قيمة المشروع وكفاءته.
+
+
+                </p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-telegram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <div class="partner card">
+                <div class="image">
+                    <img src="./assets/media/images/partners/img5.jpg" alt="partner1">
+                </div>
+                <h3>شركة الوشاح الأخضر</h3>
+                <span>شركة الوشاح الأخضر للتصميم الهندسي</span>
+                <p>
+                    الوصف: شريك الحياة والجمال في المحيط العمراني. تختص "الوشاح الأخضر" في تصميم وتنفيذ وتنسيق الحدائق
+                    والمساحات الخضراء والأماكن الخارجية للمجمعات السكنية والفيلات. من خلالهم، نثري عروضنا بعناصر الطبيعة
+                    التي تزيد من جودة الحياة والقيمة الجمالية للعقار.
+
+
+                </p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-telegram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <div class="partner card">
+                <div class="image">
+                    <img src="./assets/media/images/partners/img6.jpg" alt="partner1">
+                </div>
+                <h3>شركة البرج</h3>
+                <span>الشركة الرائدة في مجال الإكساء</span>
+                <p>
+                    الوصف: شريك الحفاظ على الهوية مع مواكبة العصر. تبرع "ذاكرة المكان" في ترميم وتجديد وتأهيل المباني
+                    التراثية والعقارات القديمة، مع الحفاظ على طابعها الأصلي ودمجها بتقنيات العصر الحديث. هذه الشراكة
+                    تمكن "يحيى العقاري" من تقديم خيارات فريدة لعشاق الأصالة والجمال ذي القصة التاريخية.
+
+                </p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-telegram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="gallary">
+        <h2 class="title-sec">معرض لأهم العقارات</h2>
+        <p class="desc-sec">تجدون مجموعة من الصور لأهم العقارات
+            يحيى للعقارات</p>
+        <div class="all-images container">
+            <div class="image">
+                <a href="./assets/media/images/gallary/img1.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img1.jpg" alt="">
+                </a>
+            </div>
+            <div class="image">
+                <a href="./assets/media/images/gallary/img2.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img2.jpg" alt="">
+                </a>
+            </div>
+            <div class="image">
+                <a href="./assets/media/images/gallary/img3.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img3.jpg" alt="">
+                </a>
+            </div>
+            <div class="image">
+                <a href="./assets/media/images/gallary/img4.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img4.jpg" alt="">
+                </a>
+            </div>
+            <div class="image">
+                <a href="./assets/media/images/gallary/img5.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img5.jpg" alt="">
+                </a>
+            </div>
+            <div class="image">
+                <a href="./assets/media/images/gallary/img6.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img6.jpg" alt="">
+                </a>
+            </div>
+            <div class="image">
+                <a href="./assets/media/images/gallary/img7.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img7.jpg" alt="">
+                </a>
+            </div>
+            <div class="image">
+                <a href="./assets/media/images/gallary/img8.jpg" data-fancybox="gallery" data-height="400px"
+                    data-width="600px">
+                    <img src="./assets/media/images/gallary/img8.jpg" alt="">
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="blogs">
+        <div class="container our-blogs">
+            <div class="latest-posts">
+                <h2>المقالات الأخيرة</h2>
+                <hr>
+                <div class="latest-posts-cards">
+                    <div class="latest-post-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/img1.jpg" alt="">
+                        </div>
+                        <h3>ارتفاع الطلب على الوحدات السكنية
+                        </h3>
+                        <p>
+                            سوق العقارات السكنية يشهد نمواً ملحوظاً خلال الربع الأول من 2024، حيث ارتفع الطلب على الشقق
+                            المتوسطة في المدن الجديدة بنسبة 18% مقارنة بالعام الماضي. هذا النمو يأتي مدعوماً بزيادة
+                            برامج
+                            التمويل المدعوم والمشروعات التنموية التي تستهدف الفئة المتوسطة، مما ينعكس إيجاباً على معدلات
+                            البيع والإيجار.
+
+
+                        </p>
+                        <button class="btn-danger">انقر لمعرفة المزيد</button>
+                        <div class="blog-info">
+                            <div class="author-info">
+                                <span class="author"> محمد العباس</span>
+                                <div class="image">
+                                    <img src="./assets/media/images/blogs/authors/auth1.jpg" alt="">
+
+                                </div>
+                            </div>
+                            <div class="secondary-info">
+                                <span>11 أيار 2025</span>
+                                <div class="readers">
+                                    <span>785</span>
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <i class="fa-solid fa-bookmark bookmark " id="bookmark1"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="latest-post-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/img2.jpg" alt="">
+                        </div>
+                        <h3>تطور الاستثمار العقاري التجاري
+                        </h3>
+                        <p>
+                            القطاع التجاري يشهد تحولاً نحو المناطق اللوجستية والطبية خارج النطاق التقليدي للمدن الكبرى.
+                            مستثمرون يتجهون إلى مناطق مثل "المنطقة اللوجستية جنوب الرياض" و"مشروع مدينة دبي الطبية"، حيث
+                            تشير التوقعات إلى نمو في العوائد الإيجارية بنحو 12% خلال العام الجاري.
+
+
+
+
+                        </p>
+                        <button class="btn-danger">انقر لمعرفة المزيد</button>
+
+                        <div class="blog-info">
+                            <div class="author-info">
+                                <span class="author"> عبد الرحمن قاسم</span>
+                                <div class="image">
+                                    <img src="./assets/media/images/blogs/authors/auth2.jpg" alt="">
+
+                                </div>
+                            </div>
+                            <div class="secondary-info">
+                                <span>11 أيار 2025</span>
+                                <div class="readers">
+                                    <span>785</span>
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <i class="fa-solid fa-bookmark bookmark " id="bookmark2"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="latest-post-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/img3.jpg" alt="">
+                        </div>
+                        <h3>التحول الرقمي في التسويق العقاري
+
+                        </h3>
+                        <p>التسويق العقاري الرقمي يسيطر على 75% من عمليات البحث والعرض، مع تزايد استخدام تقنيات الواقع
+                            الافتراضي والعروض التفاعلية ثلاثية الأبعاد. هذه التحولات تسرّع دورة البيع وتخفض التكاليف
+                            التسويقية للمطورين، وتوفر للمشتري تجربة أكثر شفافية وواقعية قبل الشراء.
+                        </p>
+                        <button class="btn-danger">انقر لمعرفة المزيد</button>
+
+                        <div class="blog-info">
+                            <div class="author-info">
+                                <span class="author"> أحمد غبيس</span>
+                                <div class="image">
+                                    <img src="./assets/media/images/blogs/authors/auth3.jpg" alt="">
+
+                                </div>
+                            </div>
+                            <div class="secondary-info">
+                                <span>31 كانون أول 2025</span>
+                                <div class="readers">
+                                    <span>121</span>
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <i class="fa-solid fa-bookmark bookmark " id="bookmark3"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="latest-post-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/img4.jpg" alt="">
+                        </div>
+                        <h3>تمويل عقاري بفوائد تنافسية
+
+                        </h3>
+                        <p>التمويل العقاري يشهد منافسة قوية بين البنوك والشركات التمويلية، حيث أطلقت عدة مؤسسات عروض
+                            تمويل بفائدة ثابتة تصل إلى 5 سنوات مع فترة سماح تبلغ 6 أشهر. هذه الخطوات تهدف إلى دعم
+                            المشترين لأول مرة وتمكينهم من امتلاك مساكن خاصة في ظل برامج الدعم الحكومي.
+
+
+
+
+                        </p>
+                        <button class="btn-danger">انقر لمعرفة المزيد</button>
+
+                        <div class="blog-info">
+                            <div class="author-info">
+                                <span class="author"> خلدون الشابطة</span>
+                                <div class="image">
+                                    <img src="./assets/media/images/blogs/authors/auth4.jpg" alt="">
+
+                                </div>
+                            </div>
+                            <div class="secondary-info">
+                                <span>11 أيار 2025</span>
+                                <div class="readers">
+                                    <span>785</span>
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <i class="fa-solid fa-bookmark bookmark " id="bookmark4"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="latest-post-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/img5.jpg" alt="">
+                        </div>
+                        <h3>نمو مشاريع التطوير المستدام
+
+                        </h3>
+                        <p>المشاريع العقارية الخضراء والمستدامة تحقق انتشاراً واسعاً، مع تخصيص العديد من الدول حوافز
+                            ضريبية وإعفاءات جزئية للمطورين الملتزمين بمعايير كفاءة الطاقة. الشهادة البيئية للمباني أصبحت
+                            معياراً جاذباً للكثير من المستثمرين والمقيمين على حد سواء.
+
+
+
+
+                        </p>
+                        <button class="btn-danger">انقر لمعرفة المزيد</button>
+
+                        <div class="blog-info">
+                            <div class="author-info">
+                                <span class="author"> نور القالش</span>
+                                <div class="image">
+                                    <img src="./assets/media/images/blogs/authors/auth5.jpg" alt="">
+
+                                </div>
+                            </div>
+                            <div class="secondary-info">
+                                <span>11 أيار 2025</span>
+                                <div class="readers">
+                                    <span>785</span>
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <i class="fa-solid fa-bookmark bookmark " id="bookmark5"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="latest-post-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/img6.jpg" alt="">
+                        </div>
+                        <h3>استقرار أسعار الفلل والفخامة
+
+                        </h3>
+                        <p>سوق العقارات الفاخرة يحافظ على استقراره النسبي، مع اتجاه ملحوظ نحو التصاميم الذكية والمساحات
+                            المفتوحة والمرافق المتكاملة. الطلب يتركز على الوحدات المطلة على الواجهات البحرية والمنتجعات
+                            السكنية، مما يعكس توجه المستهلك نحو الجودة والحياة المتكاملة أكثر من مجرد السعر.
+
+
+
+
+                        </p>
+                        <button class="btn-danger">انقر لمعرفة المزيد</button>
+
+                        <div class="blog-info">
+                            <div class="author-info">
+                                <span class="author"> علي الرحيم</span>
+                                <div class="image">
+                                    <img src="./assets/media/images/blogs/authors/auth6.jpg" alt="">
+
+                                </div>
+                            </div>
+                            <div class="secondary-info">
+                                <span>11 أيار 2025</span>
+                                <div class="readers">
+                                    <span>785</span>
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <i class="fa-solid fa-bookmark bookmark " id="bookmark6"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+            <div class="popular-posts">
+                <h2>المقالات الأكثر قراءة</h2>
+                <hr>
+                <div class="popular-posts-cards">
+                    <div class="popular-posts-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/popular-blogs/img1.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <h3>"2024: عام التحول.. هل تشهد المدن السعودية فقاعة عقارية أم مرحلة نمو جديدة؟"</h3>
+                            <p>خالد السديري متخصص في استشراف مستقبل الأسواق العقارية والتحليل الاقتصادي</p>
+                            <div class="info-date-link">
+                                <span>22 كانون ثاني 2024</span>
+                                <a href="">انقر لمعرفة المزيد</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="popular-posts-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/popular-blogs/img2.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <h3>"دليلك الشامل للمقترض الأول: كيف تحصل على أفضل عقد تمويل عقاري وتتجنب المزالق؟"</h3>
+                            <p> الكاتب: أحمد الخليل متخصص في التسويق العقاري
+                            </p>
+                            <div class="info-date-link">
+                                <span>22 حزيران 2023</span>
+                                <a href="">انقر لمعرفة المزيد</a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="popular-posts-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/popular-blogs/img3.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <h3>"المولات الصغيرة والمكاتب المشتركة: استثمارات الغد التي تتفوق على العقار السكني
+                                التقليدي."</h3>
+                            <p>محمد قاسم متخصص في الاستثمار في العقارات التجارية والإدارية</p>
+                            <div class="info-date-link">
+                                <span>1 سبتمبر 2025</span>
+                                <a href="">انقر لمعرفة المزيد</a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="popular-posts-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/popular-blogs/img4.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <h3>"من العرض إلى العقد: كيف تستخدم وسائل التواصل الاجتماعي لبيع عقارك بسرعة وسعر أفضل؟"
+                            </h3>
+                            <p>أمل عبدالله متخصصة في التسويق العقاري الرقمي وإدارة سمعة المشاريع</p>
+                            <div class="info-date-link">
+                                <span>14 آب 2024</span>
+                                <a href="">انقر لمعرفة المزيد</a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="popular-posts-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/popular-blogs/img5.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <h3>"رحلة عقار: من أرض فضاء إلى مشروع ناجح.. ما هي مراحل التطوير العقاري المخفية عن
+                                المستثمر؟"</h3>
+                            <p>تركي الفهاد متخصص في التطوير العقاري والمشاريع الكبرى</p>
+                            <div class="info-date-link">
+                                <span>24 آذار 2020</span>
+                                <a href="">انقر لمعرفة المزيد</a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="popular-posts-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/popular-blogs/img6.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <h3>"العقار الأخضر ليس رفاهية: كيف تزيد الشهادات البيئية من قيمة ممتلكك وتوفر في فواتيرك؟"
+                            </h3>
+                            <p>لينا الشمري متخصص في العقارات المستدامة والتصميم الداخلي المعاصر</p>
+                            <div class="info-date-link">
+                                <span>25 تموز 2019</span>
+                                <a href="">انقر لمعرفة المزيد</a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="popular-posts-card">
+                        <div class="image">
+                            <img src="./assets/media/images/blogs/popular-blogs/img7.jpg" alt="">
+                        </div>
+                        <div class="info">
+                            <h3>"عقد البيع الأولى: 10 بنود يجب أن لا توقع عليها قبل استشارة محامٍ عقاري."</h3>
+                            <p>وليد منصور متخصص في القوانين والعقود والمشاكل القانونية في العقار</p>
+                            <div class="info-date-link">
+                                <span>17 نيسان 2021</span>
+                                <a href="">انقر لمعرفة المزيد</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-subsecribe">
+            <div class="footer-subsecribe-inner container">
+                <div class="info">
+                    <h3>سجل الآن و اشترك في موقعنا للاطلاع على سوق العقارات في سوريا</h3>
+                    <form action="">
+                        <div class="data-form">
+                            <div class="email">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" name="" id="email">
+                            </div>
+
+                            <div class="pass">
+                                <label for="pass">كلمة المرور</label>
+                                <input type="password" name="" id="pass">
+                            </div>
+                        </div>
+                        <div class="butoons-form">
+                            <button class="btn-danger">تسجيل الدخول</button>
+                            <span>ألا تمتلك حساب ؟</span>
+                            <button class="btn-danger">سجل حساب جديد</button>
+                        </div>
+
+                    </form>
+                </div>
+                <div class="image">
+                    <img src="./assets/media/images/logo-removebg-preview.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="footer-section container">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <a href="/index.html">
+                        <img src="./assets/media/images/logo-removebg-preview.png" alt="">
+                        شركة يحيى العقارية
+                    </a>
+                </div>
+                <p>شركة يحيى العقارية شركة سورية رائدة في قطاع التطوير العقاري والاستثمار، تركز على إنشاء مشاريع سكنية
+                    وتجارية متكاملة ذات جودة عالية. تتميز برؤيتها الطموحة والتزامها بمعايير التميز والابتكار في جميع
+                    مشاريعها داخل الجمهورية العربية السورية.
+
+                </p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href=""><i class="fa-brands fa-telegram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+
+                </div>
+            </div>
+            <div class="link-about">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="">الصفحة الرئيسية</a></li>
+                    <li><a href="">عقارات</a></li>
+                    <li><a href="">وكلاء عقاريين</a></li>
+                    <li><a href="">خدمات</a></li>
+                    <li><a href="">المدونة</a></li>
+                    <li><a href="">من نحن</a></li>
+                </ul>
+            </div>
+            <div class="service-about">
+                <h3>خدماتنا المميزة</h3>
+                <ul>
+                    <li>تطوير سكني
+                    <li>تطوير تجاري
+                    <li>الإدارة العقارية
+                    <li>استشارات استثمارية
+                    <li>تسويق عقاري
+                </ul>
+            </div>
+            <div class="contact-about">
+                <h3>اتصل بنا</h3>
+                <div class="location">
+                    <span>Syria,Reif Damascus , Harast</span>
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="email">
+                    <span>khaledyahya88@gmail.com</span>
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="phone">
+                    <span>+963940908584</span>
+                    <i class="fa-solid fa-phone-volume"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <aside id="aside">
+        <div class="mobile-sidebar">
+            <a href="/"><img width="80px" src="assets/media/images/logo-removebg-preview.png" alt=""></a>
+            <ul>
+                <li><a href="">الصفحة الرئيسية</a></li>
+                <li><a href="">عقارات</a></li>
+                <li><a href="">وكلاء عقاريين</a></li>
+                <li><a href="">خدمات</a></li>
+                <li><a href="">المدونة</a></li>
+                <li><a href="">من نحن</a></li>
+            </ul>
+            <div class="search-sidebar">
+                <form action="">
+                    <input type="text" name="" id="">
+                </form>
+                <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+            <div class="social-icons">
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href=""><i class="fa-brands fa-telegram"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+
+            </div>
+
+            <div class="cta">
+                <a href="" class="btn-primary">اتصل بنا</a>
+                <a href="" class="btn-danger">انقر للمزيد</a>
+            </div>
+        </div>
+
+    </aside>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <script>
+        Fancybox.bind("[data-fancybox]", {
+            // Your custom options
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
